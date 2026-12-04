@@ -1,0 +1,4 @@
+interface:
+  display_name: "ppstudio任务创建"
+  short_description: "按材料在指定 PP Studio 场景创建采集任务并补齐定义、步骤和英文"
+  default_prompt: "用 $ppstudio-task-create，根据附件在我指定的场景下创建采集任务。"
